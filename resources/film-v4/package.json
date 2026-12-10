@@ -1,0 +1,13 @@
+{
+  "name": "tsinghua-film",
+  "version": "4.0.0",
+  "private": true,
+  "description": "清华大学 38.83 秒逐帧宣传短片",
+  "scripts": {
+    "render": "node render.cjs",
+    "stills": "node render.cjs --stills"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
